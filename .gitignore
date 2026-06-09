@@ -1,0 +1,30 @@
+# Neovim generated files
+doc/tags
+spell/*.spl
+spell/*.sug
+Session.vim
+.netrwhist
+.shada
+shada
+
+# Local plugin manager/cache data, if created inside this repo
+data/
+.lazy/
+
+# Test and debug artifacts
+.tests/
+.repro/
+debug/
+tt.*
+foo.*
+*.log
+*.tmp
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+if true then
+  return {}
+end
+
+-- require("mason").setup()
+--
+-- -- LSP servers (LSP names, not Mason package names)
+-- require("mason-lspconfig").setup({
+--   ensure_installed = {
+--     "pyright",
+--     "lua_ls",
+--     "clangd",
+--     "dockerls",
+--     "cmake",
+--   },
+--   automatic_installation = true,
+-- })
+--
+-- -- Non-LSP tools (formatters/linters/etc.)
+-- require("mason-tool-installer").setup({
+--   ensure_installed = {
+--     "black",
+--     "ruff", -- python linting (also can act as LSP if you configure ruff-lsp separately)
+--     "stylua",
+--     "clang-format",
+--     "cmakelang",
+--   },
+--   run_on_start = true,
+-- })
